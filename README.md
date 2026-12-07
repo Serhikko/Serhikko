@@ -67,4 +67,4 @@ A desktop tool that turns YouTube, Spotify, TikTok and SoundCloud links into tag
 ## Currently
 
 - BSc (Hons) Cyber Security at Bath Spa University, year 2. A grades in CodeLab, Web Dev I and Digital Forensics.
-- Open to placement, part-time, and freelance roles.
+- Open to placement, part-time, and freelance roles: serhikko.dev@proton.me
