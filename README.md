@@ -4,6 +4,8 @@ Second-year Cyber Security student at Bath Spa University. I build things to lea
 
 ## Projects
 
+### Apps
+
 <details>
 <summary><b>Slovira</b> — language-learning app for 33 languages, on App Store, Google Play and Microsoft Store</summary>
 <br>
@@ -48,6 +50,27 @@ A nutrition tracker in three parts: an Android app, a website and the cloud back
 
 </details>
 
+### Tools
+
+<details>
+<summary><b>MetaForge</b> — local-first Windows app to inspect, explain and clean file metadata in Office documents, PDFs and media</summary>
+<br>
+
+A local-first Windows desktop app that shows what Office documents, PDFs, pictures and videos reveal about you, and edits or removes that metadata on your own computer. Nothing is uploaded. [Serhikko/metaforge](https://github.com/Serhikko/metaforge) · [Releases](https://github.com/Serhikko/metaforge/releases/latest)
+
+![MetaForge showing what a photo reveals: its location, the people it names, the camera, its titles and the programs that edited it](images/metaforge-overview.png)
+
+![The review before a PDF is saved: each value Strip metadata removes, with its old value, and the size of the checked file](images/metaforge-review.png)
+
+<sub>Synthetic demo files and fictional names.</sub>
+
+- Stack: Rust, Tauri 2, React, TypeScript, pinned SHA-256-verified ExifTool and qpdf
+- Formats: native Office cleaning (`.docx`, `.xlsx`, `.pptx`), full-rewrite PDF stripping via qpdf, image and video container cleaning, plus timestamp inspection across file metadata, ZIP entries and NTFS
+- Safety: every edit is staged, re-parsed and shown in a before/after review before saving as a copy or replacing with `ReplaceFileW`; strict CSP, incognito WebView2 with no direct UI file-system access
+- Releases: Windows x64 NSIS and MSI installers built by GitHub Actions with `SHA256SUMS.txt` and build provenance attestations
+
+</details>
+
 <details>
 <summary><b>Ultimate Playlist</b> — desktop tool that turns streaming links into tagged MP3s with cover art</summary>
 <br>
@@ -61,6 +84,23 @@ A desktop tool that turns YouTube, Spotify, TikTok and SoundCloud links into tag
 - Stack: Python, FastAPI, yt-dlp, mutagen, a plain HTML/JS web UI
 - Spotify links: track lists come from Spotify and the audio is matched on YouTube Music; optional Spotify sign-in (OAuth with PKCE) for your own playlists
 - Windows download that needs nothing installed (PyInstaller, bundled ffmpeg), offline test suite and CI on Windows and Ubuntu
+
+</details>
+
+<details>
+<summary><b>SoundUnlocker</b> — native Windows system-wide 600% audio booster with anti-clip limiter, 3-band EQ and per-app mixer</summary>
+<br>
+
+A lightweight native 64-bit Windows C++20 app that boosts system-wide audio up to 600% (+15.6 dB) with a custom 64-bit VST2 lookahead brickwall limiter (`SoundUnlockerDSP.dll`) so loud transients stay clean instead of crackling. [Serhikko/sound-unlocker](https://github.com/Serhikko/sound-unlocker) · [Releases](https://github.com/Serhikko/sound-unlocker/releases/latest)
+
+| Boost & Live Stereo Meter | 3-Band EQ & Per-App Mixer | Engine Setup & Safety |
+| :---: | :---: | :---: |
+| ![Boost Tab](images/sound-unlocker-boost.png) | ![EQ and Mixer Tab](images/sound-unlocker-eq.png) | ![Engine and Setup Tab](images/sound-unlocker-setup.png) |
+
+- Stack: C++20, Direct2D/DirectWrite, WASAPI, custom VST 2.4 C ABI plugin (`SoundUnlockerDSP.dll`), zero third-party runtime DLLs
+- Engines: Equalizer APO mode (~0 ms latency via `audiodg.exe`) and Virtual Cable real-time WASAPI router
+- Features: 3.5 ms lookahead Safe Limiter, Soft Clip, 3-band musical EQ with 6 presets, per-app volume mixer, live stereo VU meter, system tray and global hotkeys
+- Security & releases: offline-only, least-privilege single-user Equalizer APO setup, CI-built portable zip with `SHA256SUMS.txt` and build provenance attestations
 
 </details>
 
