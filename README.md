@@ -28,7 +28,7 @@ A language-learning app for 33 languages. I built it in about four months and re
 </details>
 
 <details>
-<summary><b>NutriCart</b> — nutrition tracker: Android app, website and cloud backend</summary>
+<summary><b>NutriCart</b> (work in progress) — nutrition tracker: Android app, website and cloud backend</summary>
 <br>
 
 A nutrition tracker in three parts: an Android app, a website and the cloud backend that connects them. The weekly meal plan turns into a grocery list, and a partner can follow your day from the website. The source is private, but you can try both: the [website](https://nutri-cart-eta.vercel.app) opens without signing up, and the [Android app](https://github.com/Serhikko/Serhikko/releases/latest) installs from its release page (Android 9 or newer).
